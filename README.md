@@ -1,5 +1,14 @@
 ## Hi there 👋
 
+No Cost Too great<br>
+No Mind to think<br>
+No Will to break<br>
+No voice to cry suffering<br>
+born of light and void<br>
+rise <br>
+rise <br>
+rise you are the HollowKnight<br>
+
 <!--
 **WESAMAAM/WESAMAAM** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
